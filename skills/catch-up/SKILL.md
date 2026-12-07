@@ -1,5 +1,5 @@
 ---
-name: recap
+name: catch-up
 description: Catch me up on this chat after time away — goal, progress, latest results, and what needs me.
 disable-model-invocation: true
 ---
