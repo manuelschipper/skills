@@ -54,12 +54,28 @@ together. Cut prose that repeats the view. Do not preview later items.
 ## Resolve
 
 Keep the current item active through questions, clarifications, alternatives, and
-revisions; answer them from the source, not from memory. Advance only on an explicit
-response: a choice on a decision item, a go-ahead such as `next` on an understanding item,
-or a request to skip or defer. If a reply does not clearly resolve the item, ask in one
-line; never advance on a guess. When advancing, state the response in one line
-first. A response may resolve, split, or moot later items: update the map and say so when
-N changes.
+revisions. Answer from the source. Keep exploring for as many questions as the user
+wants. Never offer to move on just because they've asked many questions.
+
+If the same point keeps tripping the user up, try a different explanation or example.
+If they still seem stuck, express frustration or fatigue, or can't decide, use the
+turn's one prompt to offer a choice, then wait.
+
+“Want to keep digging, come back to this before we wrap up, or skip it?”
+
+Advance only on an explicit response. Accept a choice on a decision item, a go-ahead
+such as `next` on an understanding item, or either of these requests on any item:
+
+- **Defer** — Revisit the item once before closing, after the other items. If the
+  user defers it again, leave it open in the readback.
+- **Skip** — Include the item as skipped in the readback. Reopen it only on request.
+
+When there's nothing else to cover first, offer to leave the item open for another
+session. If the user defers it, mark it deferred in the readback without asking again.
+
+If the reply is unclear, ask in one line. Never advance on a guess. When advancing,
+state the response in one line first. Update the map if a response resolves, splits,
+or makes later items irrelevant. Say when N changes.
 
 ## Close
 
