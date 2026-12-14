@@ -30,14 +30,26 @@ Serve exactly one item per turn, in this shape:
 
 - `n/N` and a short title.
 - The point, in one plain sentence.
-- The smallest view that carries the evidence: a quote for exact wording, a table for
-  comparison, a diff for what changes, an indented tree for structure, pseudocode for
-  logic, a sequence or flow diagram for interaction. Prose alone only when the item has no structure to show.
+- The smallest view that carries the evidence. Use prose alone when there's no structure
+  to show.
 - On a decision item, your recommendation, visibly separate from the source.
 - One prompt. Then stop.
 
-Include only the context this item needs. Use plain words and define any term the source
-leaves undefined. Do not preview later items.
+Choose the view that makes this item easiest to grasp.
+
+- For changes to code, file layouts, or call trees, use a fenced `diff` block. Mark
+  removals with `-` and additions with `+` for color highlighting. Keep just enough
+  unchanged context to locate the change. If most of the code is new, show the whole
+  block with its language tag.
+- For interactions or data flow, use a fenced `mermaid` block when a diagram helps.
+  Use a sequence diagram when timing or order matters and a flowchart for branching
+  paths. Include only the actors and steps this item needs.
+- Quote exact wording, compare options in a table, show hierarchy in an indented tree,
+  or sketch logic in pseudocode.
+
+Use plain words and define any term the source leaves undefined. Use the source's names
+and label proposed changes. Check that the opening sentence and view make the point
+together. Cut prose that repeats the view. Do not preview later items.
 
 ## Resolve
 
